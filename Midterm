@@ -1,0 +1,70 @@
+# Midterm
+# Grade: 84/100
+
+
+# Question A
+# Score: 40/40
+print("[Speed, Distance, and Time Calculator]")
+speed = float(input("Enter your speed value, -1 for unknown: "))
+distance = float(input("Enter your distance value, -1 for unknown: "))
+time = float(input("Enter your time value, -1 for unknown: "))
+
+if speed == -1 and distance > -1 and time > -1:
+    speed_value = distance / time
+    print(f"We are solving for: Speed which is {speed_value} m/s")
+
+elif distance == -1 and speed > -1 and time > -1:
+    distance_value = speed * time
+    print(f"We are solving for: Distance which is {distance_value} m")
+
+elif time == -1 and speed > -1 and distance > -1:
+    time_value = distance / speed
+    print(f"We are solving for: Time which is {time_value} s")
+
+else:
+    print("Only one value must be unknown.")
+
+# Question B
+# Score: 40/40
+
+print("[Atlanta United Scoreboard]")
+team = input("Who did we play against?: ")
+we_score = int(input("How many goals did we score?: "))
+they_score = int(input("How many goals did they score?: "))
+print()
+
+print(f"Atlanta United vs {team}")
+print(f"{we_score} - {they_score}")
+
+if we_score > they_score:
+    if we_score - they_score == 1 and they_score > 0:
+        if team == "Orlando City SC":
+            print("Oh, that feeling when you beat Orlando!")
+        else:
+            print("That was close!")
+    else:
+        print("We are the A!")
+
+elif they_score > we_score:
+    if they_score - we_score <= 3 and we_score == 0:
+        print("That was rough!")
+    else:
+        print("Not great!")
+
+else:
+    print("At least that's 1 point.")
+
+# Question C
+# Score: 4/20
+
+row = int(input("Enter a number (No. of rows for pyramid): "))
+
+while True:
+    for i in ((row * 2) - 1):
+        print("*", end="")
+    for j in ((row * 2) - 1):
+        print("*", end="\n")
+    break
+
+
+
