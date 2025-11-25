@@ -1,0 +1,74 @@
+# Final Exam
+# Grade: 56.0/100
+
+
+# Question 1
+# Score: 40/40
+def kitchen(order_number, size):
+    if order_number == 1:
+        cook = "Chicken Sandwich"
+    if order_number == 2:
+        cook = "Chicken Strips"
+    return f"Kitchen: Preparing one {size} {cook} meal coming up...\n... Done!\n\nFront: One {size} meal {cook} ready for pickup!"
+
+print("[Welcome to Chic-fil-Owl]")
+order_number = int(input("What do you want to order? (1,2): "))
+size = input("Meal Size? (Small, Medium, Large): ")
+print()
+print(kitchen(order_number, size))
+
+
+# Question 2
+# Score: 10/30
+num_input = input("Enter a number or -1 to stop: ")
+num = list(map(int, num_input))
+menu = "Please choose from the following menu\n1- List all numbers\n2- Largest number entered\n3- Lowest number entered\n4- Product of all numbers\n5- Quit the program"
+
+i = 0
+while True:
+    for i in num_input:
+        if num_input != -1:
+            i += 1
+        else:
+            i = 0
+
+    choice = int(input(f"{menu}\n"))
+    if choice == 1:
+        print(num)
+    elif choice == 2:
+        largest =
+        print(f"Largest number entered = {largest}")
+
+    elif choice == 3:
+        lowest =
+        print(f"Lowest number entered = {lowest}")
+
+    elif choice == 4:
+        product =
+        print(f"Product of all numbers = {product}")
+
+    else:
+        print("Thank you! See you again")
+
+
+# Question 3
+# Score 6/30
+old_text = "KSU"
+new_text = "Click Here"
+text = f"[Menu]\n{new_text}\n{old_text}\n"
+
+path = "https://www.kennesaw.edu/"
+path = "https://www.google.com"
+
+class hyperlink:
+    def display():
+        return text
+    def click():
+        return f"[Clicking all links]\nRedirecting to {path class attribute}..."
+    def changeText():
+        return f"[Changing hyperlink text]\nText must be different from the original\nChanging text from '{old_text}' to '{new_text}"
+
+print(display())
+print(changeText())
+print(click())
+
